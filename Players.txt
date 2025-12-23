@@ -1,0 +1,724 @@
+Oliver Goulstone,Cardiff Crocodiles,Wales,True
+Oliver Goulstone,Cardiff Crocodiles,Wales,True
+Benji Morgan,Tenby Rums,Wales
+Benji Morgan,Tenby Rums,Wales
+Ravindra Jadeja,Tenby Rums,India
+Ravindra Jadeja,Tenby Rums,India
+Ravindra Jadeja,Tenby Rums,India
+Ravindra Jadeja,Tenby Rums,India
+Abbo Dembe,Port Talbot Pirates,Uganda
+Abbo Dembe,Port Talbot Pirates,Uganda
+Steffan Jones,Bala Barbarians,Wales
+Steffan Jones,Bala Barbarians,Wales
+Rhys Daley,Swansea Snakes,Wales
+Rhys Daley,Swansea Snakes,Wales
+Babar Azam,Holyhead Wigwams,Pakistan
+Babar Azam,Holyhead Wigwams,Pakistan
+Babar Azam,Holyhead Wigwams,Pakistan
+Babar Azam,Holyhead Wigwams,Pakistan
+Tom Richards,Aberystwyth Arrows,Wales
+Tom Richards,Aberystwyth Arrows,Wales
+Jack Leach,Cardiff Crocodiles,England
+Jack Leach,Cardiff Crocodiles,England
+Jack Leach,Cardiff Crocodiles,England
+Jack Leach,Cardiff Crocodiles,England
+Alley Fannel,Tylwch Honey Badgers,Ireland
+Alley Fannel,Tylwch Honey Badgers,Ireland
+Nathan Lyon,Holyhead Wigwams,Australia
+Nathan Lyon,Holyhead Wigwams,Australia
+Nathan Lyon,Holyhead Wigwams,Australia
+Nathan Lyon,Holyhead Wigwams,Australia
+Giovanni Climbero,Cardiff Crocodiles,Italy,True
+Giovanni Climbero,Cardiff Crocodiles,Italy,True
+Shubman Gill,Bala Barbarians,India
+Shubman Gill,Bala Barbarians,India
+Shubman Gill,Bala Barbarians,India
+Shubman Gill,Bala Barbarians,India
+Darren Gilbraithe,Colwyn Bay Centurions,Wales,True
+O.D. Yola,Nantgaredig Nighthawks,Wales
+O.D. Yola,Nantgaredig Nighthawks,Wales
+Joe Bryant,Swansea Snakes,Wales
+Joe Bryant,Swansea Snakes,Wales
+Billy Mulligan,Cardiff Crocodiles,Wales
+Phil Salt,Colwyn Bay Centurions,England,True
+Phil Salt,Colwyn Bay Centurions,England,True
+Phil Salt,Colwyn Bay Centurions,England,True
+Phil Salt,Colwyn Bay Centurions,England,True
+Steven Smith,Swansea Snakes,Australia
+Steven Smith,Swansea Snakes,Australia
+Steven Smith,Swansea Snakes,Australia
+Steven Smith,Swansea Snakes,Australia
+Shreyas Iyer,Hay on Wye Lowreys,India
+Shreyas Iyer,Hay on Wye Lowreys,India
+Shreyas Iyer,Hay on Wye Lowreys,India
+Shreyas Iyer,Hay on Wye Lowreys,India
+Mark Owen,Swansea Snakes,Wales
+Mark Owen,Swansea Snakes,Wales
+Alan Riggard,Bala Barbarians,Wales
+Harry Bryant,Swansea Snakes,Wales
+Mike Lowrey,Hay on Wye Lowreys,Wales
+Andrew Thomas,Swansea Snakes,Wales
+Andrew Thomas,Swansea Snakes,Wales
+Greggles O'Leary,Holyhead Wigwams,Ireland
+James DeLion,Cardiff Crocodiles,Wales
+James DeLion,Cardiff Crocodiles,Wales
+Quinton de Kock,Colwyn Bay Centurions,South Africa,True
+Quinton de Kock,Colwyn Bay Centurions,South Africa,True
+Quinton de Kock,Colwyn Bay Centurions,South Africa,True
+Quinton de Kock,Colwyn Bay Centurions,South Africa,True
+Peter Kingdom,Bala Barbarians,Wales
+Peter Kingdom,Bala Barbarians,Wales
+Branston Constantine,Aberystwyth Arrows,West Indies
+Branston Constantine,Aberystwyth Arrows,West Indies
+Johannes Fridgikis,Swansea Snakes,Greece
+Johannes Fridgikis,Swansea Snakes,Greece
+Miremba Trevor Kissa,Bala Barbarians,Uganda
+Miremba Trevor Kissa,Bala Barbarians,Uganda
+Everton Wednesday,Nantgaredig Nighthawks,West Indies
+Everton Wednesday,Nantgaredig Nighthawks,West Indies
+Mitchell Starc,Nantgaredig Nighthawks,Australia
+Mitchell Starc,Nantgaredig Nighthawks,Australia
+Mitchell Starc,Nantgaredig Nighthawks,Australia
+Mitchell Starc,Nantgaredig Nighthawks,Australia
+Oli Taylor,Caernarfon Casuals,Wales
+Oli Taylor,Caernarfon Casuals,Wales
+Gwillym Griffiths,Caernarfon Casuals,Wales,True
+Rohit Sharma,Hay on Wye Lowreys,India
+Rohit Sharma,Hay on Wye Lowreys,India
+Rohit Sharma,Hay on Wye Lowreys,India
+Rohit Sharma,Hay on Wye Lowreys,India
+Ben Duckett,Caernarfon Casuals,England
+Ben Duckett,Caernarfon Casuals,England
+Ben Duckett,Caernarfon Casuals,England
+Ben Duckett,Caernarfon Casuals,England
+KL Rahul,Caernarfon Casuals,India,True
+KL Rahul,Caernarfon Casuals,India,True
+KL Rahul,Caernarfon Casuals,India,True
+KL Rahul,Caernarfon Casuals,India,True
+Aarac Thapa,Port Talbot Pirates,Nepal
+Aarac Thapa,Port Talbot Pirates,Nepal
+Travis Head,Aberystwyth Arrows,Australia
+Travis Head,Aberystwyth Arrows,Australia
+Travis Head,Aberystwyth Arrows,Australia
+Travis Head,Aberystwyth Arrows,Australia
+Oiyvs Dogg,Bala Barbarians,Greece
+Oiyvs Dogg,Bala Barbarians,Greece
+Yashasvi Jaiswal,Aberystwyth Arrows,India
+Yashasvi Jaiswal,Aberystwyth Arrows,India
+Yashasvi Jaiswal,Aberystwyth Arrows,India
+Yashasvi Jaiswal,Aberystwyth Arrows,India
+Chris Lever,Swansea Snakes,England
+Chris Lever,Swansea Snakes,England
+Adil Rashid,Colwyn Bay Centurions,England
+Adil Rashid,Colwyn Bay Centurions,England
+Adil Rashid,Colwyn Bay Centurions,England
+Adil Rashid,Colwyn Bay Centurions,England
+Shadab Khan,Tylwch Honey Badgers,Pakistan
+Shadab Khan,Tylwch Honey Badgers,Pakistan
+Shadab Khan,Tylwch Honey Badgers,Pakistan
+Shadab Khan,Tylwch Honey Badgers,Pakistan
+Will Jacks,Port Talbot Pirates,England
+Will Jacks,Port Talbot Pirates,England
+Will Jacks,Port Talbot Pirates,England
+Will Jacks,Port Talbot Pirates,England
+David Warner,Hay on Wye Lowreys,Australia
+David Warner,Hay on Wye Lowreys,Australia
+David Warner,Hay on Wye Lowreys,Australia
+David Warner,Hay on Wye Lowreys,Australia
+Adam Zampa,Hay on Wye Lowreys,Australia
+Adam Zampa,Hay on Wye Lowreys,Australia
+Adam Zampa,Hay on Wye Lowreys,Australia
+Adam Zampa,Hay on Wye Lowreys,Australia
+Elmer Swerve,Tylwch Honey Badgers,Wales
+Christodoulos Bogdanos,Tenby Rums,Greece
+Christodoulos Bogdanos,Tenby Rums,Greece
+Nicholas Pooran,Holyhead Wigwams,West Indies,True
+Nicholas Pooran,Holyhead Wigwams,West Indies,True
+Nicholas Pooran,Holyhead Wigwams,West Indies,True
+Nicholas Pooran,Holyhead Wigwams,West Indies,True
+Kuldeep Yadav,Cardiff Crocodiles,India
+Kuldeep Yadav,Cardiff Crocodiles,India
+Kuldeep Yadav,Cardiff Crocodiles,India
+Kuldeep Yadav,Cardiff Crocodiles,India
+Damien Lancaster,Nantgaredig Nighthawks,Sri Lanka
+Damien Lancaster,Nantgaredig Nighthawks,Sri Lanka
+Mohammad Rizwan,Tylwch Honey Badgers,Pakistan,True
+Mohammad Rizwan,Tylwch Honey Badgers,Pakistan,True
+Mohammad Rizwan,Tylwch Honey Badgers,Pakistan,True
+Mohammad Rizwan,Tylwch Honey Badgers,Pakistan,True
+Joe Thomson,Nantgaredig Nighthawks,Wales
+Salman Ali Agha,Aberystwyth Arrows,Pakistan
+Salman Ali Agha,Aberystwyth Arrows,Pakistan
+Salman Ali Agha,Aberystwyth Arrows,Pakistan
+Salman Ali Agha,Aberystwyth Arrows,Pakistan
+Mohammad Shami,Tylwch Honey Badgers,India
+Mohammad Shami,Tylwch Honey Badgers,India
+Mohammad Shami,Tylwch Honey Badgers,India
+Mohammad Shami,Tylwch Honey Badgers,India
+Brydon Carse,Colwyn Bay Centurions,England
+Brydon Carse,Colwyn Bay Centurions,England
+Brydon Carse,Colwyn Bay Centurions,England
+Brydon Carse,Colwyn Bay Centurions,England
+Rashid Khan,Nantgaredig Nighthawks,Afghanistan
+Rashid Khan,Nantgaredig Nighthawks,Afghanistan
+Rashid Khan,Nantgaredig Nighthawks,Afghanistan
+Rashid Khan,Nantgaredig Nighthawks,Afghanistan
+Pat Cummins,Port Talbot Pirates,Australia
+Pat Cummins,Port Talbot Pirates,Australia
+Pat Cummins,Port Talbot Pirates,Australia
+Pat Cummins,Port Talbot Pirates,Australia
+Callum Williamson,Aberystwyth Arrows,Wales,True
+Callum Williamson,Aberystwyth Arrows,Wales,True
+Tom Lungley,Aberystwyth Arrows,Wales
+Ray Edge,Bala Barbarians,Wales
+Ray Edge,Bala Barbarians,Wales
+Joseph Jones,Caernarfon Casuals,Wales
+Joseph Jones,Caernarfon Casuals,Wales
+Harry Jones,Nantgaredig Nighthawks,Wales
+Harry Jones,Nantgaredig Nighthawks,Wales
+Dinesh Chandimal,Tenby Rums,Sri Lanka,True
+Dinesh Chandimal,Tenby Rums,Sri Lanka,True
+Dinesh Chandimal,Tenby Rums,Sri Lanka,True
+Dinesh Chandimal,Tenby Rums,Sri Lanka,True
+David Taylor,Tenby Rums,Wales
+Jos Buttler,Bala Barbarians,England,True
+Jos Buttler,Bala Barbarians,England,True
+Jos Buttler,Bala Barbarians,England,True
+Jos Buttler,Bala Barbarians,England,True
+Fredo Lombardo,Caernarfon Casuals,Italy
+Fredo Lombardo,Caernarfon Casuals,Italy
+Alex Hales,Holyhead Wigwams,England
+Alex Hales,Holyhead Wigwams,England
+Alex Hales,Holyhead Wigwams,England
+Alex Hales,Holyhead Wigwams,England
+Hedd Wyn Jones,Tylwch Honey Badgers,Wales
+Hedd Wyn Jones,Tylwch Honey Badgers,Wales
+Virat Kohli,Hay on Wye Lowreys,India
+Virat Kohli,Hay on Wye Lowreys,India
+Virat Kohli,Hay on Wye Lowreys,India
+Virat Kohli,Hay on Wye Lowreys,India
+Fabio Lombardo,Caernarfon Casuals,Italy
+Fabio Lombardo,Caernarfon Casuals,Italy
+Nayf Williamson,Port Talbot Pirates,Wales
+James Anderson,Aberystwyth Arrows,England
+James Anderson,Aberystwyth Arrows,England
+James Anderson,Aberystwyth Arrows,England
+James Anderson,Aberystwyth Arrows,England
+Scott Boland,Colwyn Bay Centurions,Australia
+Scott Boland,Colwyn Bay Centurions,Australia
+Scott Boland,Colwyn Bay Centurions,Australia
+Scott Boland,Colwyn Bay Centurions,Australia
+Roston Chase,Cardiff Crocodiles,West Indies
+Roston Chase,Cardiff Crocodiles,West Indies
+Roston Chase,Cardiff Crocodiles,West Indies
+Roston Chase,Cardiff Crocodiles,West Indies
+MS Dhoni,Hay on Wye Lowreys,India,True
+MS Dhoni,Hay on Wye Lowreys,India,True
+MS Dhoni,Hay on Wye Lowreys,India,True
+MS Dhoni,Hay on Wye Lowreys,India,True
+Blessing Muzarabani,Tenby Rums,Zimbabwe
+Blessing Muzarabani,Tenby Rums,Zimbabwe
+Blessing Muzarabani,Tenby Rums,Zimbabwe
+Blessing Muzarabani,Tenby Rums,Zimbabwe
+Rinku Singh,Holyhead Wigwams,India
+Rinku Singh,Holyhead Wigwams,India
+Rinku Singh,Holyhead Wigwams,India
+Rinku Singh,Holyhead Wigwams,India
+Talfryn Jenkins,Holyhead Wigwams,Wales
+Talfryn Jenkins,Holyhead Wigwams,Wales
+Marnus Labuschagne,Swansea Snakes,Australia
+Marnus Labuschagne,Swansea Snakes,Australia
+Marnus Labuschagne,Swansea Snakes,Australia
+Marnus Labuschagne,Swansea Snakes,Australia
+Glenn Maxwell,Bala Barbarians,Australia
+Glenn Maxwell,Bala Barbarians,Australia
+Glenn Maxwell,Bala Barbarians,Australia
+Glenn Maxwell,Bala Barbarians,Australia
+Shan Masood,Tylwch Honey Badgers,Pakistan
+Shan Masood,Tylwch Honey Badgers,Pakistan
+Shan Masood,Tylwch Honey Badgers,Pakistan
+Shan Masood,Tylwch Honey Badgers,Pakistan
+Mitchell Santner,Hay on Wye Lowreys,New Zealand
+Mitchell Santner,Hay on Wye Lowreys,New Zealand
+Mitchell Santner,Hay on Wye Lowreys,New Zealand
+Mitchell Santner,Hay on Wye Lowreys,New Zealand
+Imam-Ul-Haq,Tylwch Honey Badgers,Pakistan
+Imam-Ul-Haq,Tylwch Honey Badgers,Pakistan
+Imam-Ul-Haq,Tylwch Honey Badgers,Pakistan
+Imam-Ul-Haq,Tylwch Honey Badgers,Pakistan
+Tristan Stubbs,Aberystwyth Arrows,South Africa
+Tristan Stubbs,Aberystwyth Arrows,South Africa
+Tristan Stubbs,Aberystwyth Arrows,South Africa
+Tristan Stubbs,Aberystwyth Arrows,South Africa
+Luca Montagne,Tenby Rums,Italy
+Luca Montagne,Tenby Rums,Italy
+Zak Crawley,Colwyn Bay Centurions,England
+Zak Crawley,Colwyn Bay Centurions,England
+Zak Crawley,Colwyn Bay Centurions,England
+Zak Crawley,Colwyn Bay Centurions,England
+Kyle Jamieson,Port Talbot Pirates,New Zealand
+Kyle Jamieson,Port Talbot Pirates,New Zealand
+Kyle Jamieson,Port Talbot Pirates,New Zealand
+Kyle Jamieson,Port Talbot Pirates,New Zealand
+Benny Lovelock,Hay on Wye Lowreys,Wales
+Benny Lovelock,Hay on Wye Lowreys,Wales
+Ollie Pope,Cardiff Crocodiles,England
+Ollie Pope,Cardiff Crocodiles,England
+Ollie Pope,Cardiff Crocodiles,England
+Ollie Pope,Cardiff Crocodiles,England
+Varun Chakaravarthy,Nantgaredig Nighthawks,India
+Varun Chakaravarthy,Nantgaredig Nighthawks,India
+Varun Chakaravarthy,Nantgaredig Nighthawks,India
+Varun Chakaravarthy,Nantgaredig Nighthawks,India
+Simon Harmer,Holyhead Wigwams,South Africa
+Simon Harmer,Holyhead Wigwams,South Africa
+Simon Harmer,Holyhead Wigwams,South Africa
+Simon Harmer,Holyhead Wigwams,South Africa
+Chris Woakes,Bala Barbarians,England
+Chris Woakes,Bala Barbarians,England
+Chris Woakes,Bala Barbarians,England
+Chris Woakes,Bala Barbarians,England
+Dawid Malan,Nantgaredig Nighthawks,England
+Dawid Malan,Nantgaredig Nighthawks,England
+Dawid Malan,Nantgaredig Nighthawks,England
+Dawid Malan,Nantgaredig Nighthawks,England
+Gus Atkinson,Port Talbot Pirates,England
+Gus Atkinson,Port Talbot Pirates,England
+Gus Atkinson,Port Talbot Pirates,England
+Gus Atkinson,Port Talbot Pirates,England
+Mohammed Siraj,Cardiff Crocodiles,India
+Mohammed Siraj,Cardiff Crocodiles,India
+Mohammed Siraj,Cardiff Crocodiles,India
+Mohammed Siraj,Cardiff Crocodiles,India
+Jamie Smith,Swansea Snakes,England,True
+Jamie Smith,Swansea Snakes,England,True
+Jamie Smith,Swansea Snakes,England,True
+Jamie Smith,Swansea Snakes,England,True
+Scott Griffiths,Tylwch Honey Badgers,Wales,True
+Scott Griffiths,Tylwch Honey Badgers,Wales,True
+Abrar Ahmed,Holyhead Wigwams,Pakistan
+Abrar Ahmed,Holyhead Wigwams,Pakistan
+Abrar Ahmed,Holyhead Wigwams,Pakistan
+Abrar Ahmed,Holyhead Wigwams,Pakistan
+Sudan Jeff,Nantgaredig Nighthawks,Uganda
+Sudan Jeff,Nantgaredig Nighthawks,Uganda
+Spencer Johnson,Aberystwyth Arrows,Australia
+Spencer Johnson,Aberystwyth Arrows,Australia
+Spencer Johnson,Aberystwyth Arrows,Australia
+Spencer Johnson,Aberystwyth Arrows,Australia
+Jack Leaning,Cardiff Crocodiles,England
+Jack Leaning,Cardiff Crocodiles,England
+Jack Leaning,Cardiff Crocodiles,England
+Jack Leaning,Cardiff Crocodiles,England
+Stavros Papadopoulos,Swansea Snakes,Greece
+Stavros Papadopoulos,Swansea Snakes,Greece
+James Vince,Swansea Snakes,England
+James Vince,Swansea Snakes,England
+James Vince,Swansea Snakes,England
+James Vince,Swansea Snakes,England
+Keshav Maharaj,Colwyn Bay Centurions,South Africa
+Keshav Maharaj,Colwyn Bay Centurions,South Africa
+Keshav Maharaj,Colwyn Bay Centurions,South Africa
+Keshav Maharaj,Colwyn Bay Centurions,South Africa
+Liam Dawson,Colwyn Bay Centurions,England
+Liam Dawson,Colwyn Bay Centurions,England
+Liam Dawson,Colwyn Bay Centurions,England
+Liam Dawson,Colwyn Bay Centurions,England
+Mark Wood,Tenby Rums,England
+Mark Wood,Tenby Rums,England
+Mark Wood,Tenby Rums,England
+Mark Wood,Tenby Rums,England
+Sam Hain,Port Talbot Pirates,England
+Sam Hain,Port Talbot Pirates,England
+Sam Hain,Port Talbot Pirates,England
+Sam Hain,Port Talbot Pirates,England
+Haris Rauf,Bala Barbarians,Pakistan
+Haris Rauf,Bala Barbarians,Pakistan
+Haris Rauf,Bala Barbarians,Pakistan
+Haris Rauf,Bala Barbarians,Pakistan
+Ryan Higgins,Holyhead Wigwams,England
+Ryan Higgins,Holyhead Wigwams,England
+Ryan Higgins,Holyhead Wigwams,England
+Ryan Higgins,Holyhead Wigwams,England
+Mark Adair,Cardiff Crocodiles,Ireland
+Mark Adair,Cardiff Crocodiles,Ireland
+Mark Adair,Cardiff Crocodiles,Ireland
+Mark Adair,Cardiff Crocodiles,Ireland
+Jordan Cox,Port Talbot Pirates,England,True
+Jordan Cox,Port Talbot Pirates,England,True
+Jordan Cox,Port Talbot Pirates,England,True
+Jordan Cox,Port Talbot Pirates,England,True
+Norman Dorrans,Caernarfon Casuals,Ireland
+Norman Dorrans,Caernarfon Casuals,Ireland
+Bill Lewis,Aberystwyth Arrows,England
+Bill Lewis,Aberystwyth Arrows,England
+Peter Elkington,Aberystwyth Arrows,Wales
+Peter Elkington,Aberystwyth Arrows,Wales
+Faf du Plessis,Caernarfon Casuals,South Africa
+Faf du Plessis,Caernarfon Casuals,South Africa
+Faf du Plessis,Caernarfon Casuals,South Africa
+Faf du Plessis,Caernarfon Casuals,South Africa
+Luke Wood,Hay on Wye Lowreys,England
+Luke Wood,Hay on Wye Lowreys,England
+Luke Wood,Hay on Wye Lowreys,England
+Luke Wood,Hay on Wye Lowreys,England
+Trent Boult,Caernarfon Casuals,New Zealand
+Trent Boult,Caernarfon Casuals,New Zealand
+Trent Boult,Caernarfon Casuals,New Zealand
+Trent Boult,Caernarfon Casuals,New Zealand
+Mohammad Nabi,Tylwch Honey Badgers,Afghanistan
+Mohammad Nabi,Tylwch Honey Badgers,Afghanistan
+Mohammad Nabi,Tylwch Honey Badgers,Afghanistan
+Mohammad Nabi,Tylwch Honey Badgers,Afghanistan
+Tom Alsop,Bala Barbarians,England,True
+Tom Alsop,Bala Barbarians,England,True
+Tom Alsop,Bala Barbarians,England,True
+Tom Alsop,Bala Barbarians,England,True
+Cameron Bancroft,Cardiff Crocodiles,Australia,True
+Cameron Bancroft,Cardiff Crocodiles,Australia,True
+Cameron Bancroft,Cardiff Crocodiles,Australia,True
+Cameron Bancroft,Cardiff Crocodiles,Australia,True
+James Rew,Aberystwyth Arrows,England,True
+James Rew,Aberystwyth Arrows,England,True
+James Rew,Aberystwyth Arrows,England,True
+James Rew,Aberystwyth Arrows,England,True
+Adam Rossington,Hay on Wye Lowreys,England,True
+Adam Rossington,Hay on Wye Lowreys,England,True
+Adam Rossington,Hay on Wye Lowreys,England,True
+Adam Rossington,Hay on Wye Lowreys,England,True
+Lorcan Tucker,Holyhead Wigwams,Ireland
+Lorcan Tucker,Holyhead Wigwams,Ireland
+Lorcan Tucker,Holyhead Wigwams,Ireland
+Lorcan Tucker,Holyhead Wigwams,Ireland
+Tom Westley,Nantgaredig Nighthawks,England
+Tom Westley,Nantgaredig Nighthawks,England
+Tom Westley,Nantgaredig Nighthawks,England
+Tom Westley,Nantgaredig Nighthawks,England
+Nathan Davies,Tylwch Honey Badgers,Wales
+Nathan Davies,Tylwch Honey Badgers,Wales
+Andrew Balbirnie,Tylwch Honey Badgers,Ireland
+Andrew Balbirnie,Tylwch Honey Badgers,Ireland
+Andrew Balbirnie,Tylwch Honey Badgers,Ireland
+Andrew Balbirnie,Tylwch Honey Badgers,Ireland
+Lukas Carey,Nantgaredig Nighthawks,Wales
+Lukas Carey,Nantgaredig Nighthawks,Wales
+Lukas Carey,Nantgaredig Nighthawks,Wales
+Lukas Carey,Nantgaredig Nighthawks,Wales
+Tom Banton,Nantgaredig Nighthawks,England,True
+Tom Banton,Nantgaredig Nighthawks,England,True
+Tom Banton,Nantgaredig Nighthawks,England,True
+Tom Banton,Nantgaredig Nighthawks,England,True
+Keaton Jennings,Colwyn Bay Centurions,England
+Keaton Jennings,Colwyn Bay Centurions,England
+Keaton Jennings,Colwyn Bay Centurions,England
+Keaton Jennings,Colwyn Bay Centurions,England
+Kiran Carlson,Port Talbot Pirates,Wales
+Kiran Carlson,Port Talbot Pirates,Wales
+Kiran Carlson,Port Talbot Pirates,Wales
+Kiran Carlson,Port Talbot Pirates,Wales
+Peter Harris,Tylwch Honey Badgers,Wales
+Peter Harris,Tylwch Honey Badgers,Wales
+Ben Foakes,Caernarfon Casuals,England,True
+Ben Foakes,Caernarfon Casuals,England,True
+Ben Foakes,Caernarfon Casuals,England,True
+Ben Foakes,Caernarfon Casuals,England,True
+Jhye Richardson,Swansea Snakes,Australia
+Jhye Richardson,Swansea Snakes,Australia
+Jhye Richardson,Swansea Snakes,Australia
+Jhye Richardson,Swansea Snakes,Australia
+Adam Lyth,Hay on Wye Lowreys,England
+Adam Lyth,Hay on Wye Lowreys,England
+Adam Lyth,Hay on Wye Lowreys,England
+Adam Lyth,Hay on Wye Lowreys,England
+Harry Tector,Bala Barbarians,Ireland
+Harry Tector,Bala Barbarians,Ireland
+Harry Tector,Bala Barbarians,Ireland
+Harry Tector,Bala Barbarians,Ireland
+Shoaib Bashir,Caernarfon Casuals,England
+Shoaib Bashir,Caernarfon Casuals,England
+Shoaib Bashir,Caernarfon Casuals,England
+Shoaib Bashir,Caernarfon Casuals,England
+Adam Hose,Port Talbot Pirates,England
+Adam Hose,Port Talbot Pirates,England
+Adam Hose,Port Talbot Pirates,England
+Adam Hose,Port Talbot Pirates,England
+Chris Lynn,Aberystwyth Arrows,Australia
+Chris Lynn,Aberystwyth Arrows,Australia
+Chris Lynn,Aberystwyth Arrows,Australia
+Chris Lynn,Aberystwyth Arrows,Australia
+Riley Meredith,Colwyn Bay Centurions,Australia
+Riley Meredith,Colwyn Bay Centurions,Australia
+Riley Meredith,Colwyn Bay Centurions,Australia
+Riley Meredith,Colwyn Bay Centurions,Australia
+Will O'Rourke,Nantgaredig Nighthawks,New Zealand
+Will O'Rourke,Nantgaredig Nighthawks,New Zealand
+Will O'Rourke,Nantgaredig Nighthawks,New Zealand
+Will O'Rourke,Nantgaredig Nighthawks,New Zealand
+Michael Pepper,Swansea Snakes,England,True
+Michael Pepper,Swansea Snakes,England,True
+Michael Pepper,Swansea Snakes,England,True
+Michael Pepper,Swansea Snakes,England,True
+Tabraiz Shamsi,Hay on Wye Lowreys,South Africa
+Tabraiz Shamsi,Hay on Wye Lowreys,South Africa
+Tabraiz Shamsi,Hay on Wye Lowreys,South Africa
+Tabraiz Shamsi,Hay on Wye Lowreys,South Africa
+Curtis Campher,Tylwch Honey Badgers,Ireland
+Curtis Campher,Tylwch Honey Badgers,Ireland
+Curtis Campher,Tylwch Honey Badgers,Ireland
+Curtis Campher,Tylwch Honey Badgers,Ireland
+Liam Livingstone,Cardiff Crocodiles,England
+Liam Livingstone,Cardiff Crocodiles,England
+Liam Livingstone,Cardiff Crocodiles,England
+Liam Livingstone,Cardiff Crocodiles,England
+Chris Jordan,Tenby Rums,England
+Chris Jordan,Tenby Rums,England
+Chris Jordan,Tenby Rums,England
+Chris Jordan,Tenby Rums,England
+Jamie McIlroy,Colwyn Bay Centurions,Wales
+Jamie McIlroy,Colwyn Bay Centurions,Wales
+Jamie McIlroy,Colwyn Bay Centurions,Wales
+Jamie McIlroy,Colwyn Bay Centurions,Wales
+Billy Root,Port Talbot Pirates,England
+Billy Root,Port Talbot Pirates,England
+Billy Root,Port Talbot Pirates,England
+Billy Root,Port Talbot Pirates,England
+Wanindu Hasaranga,Caernarfon Casuals,Sri Lanka
+Wanindu Hasaranga,Caernarfon Casuals,Sri Lanka
+Wanindu Hasaranga,Caernarfon Casuals,Sri Lanka
+Wanindu Hasaranga,Caernarfon Casuals,Sri Lanka
+Hilton Cartwright,Tylwch Honey Badgers,Australia
+Hilton Cartwright,Tylwch Honey Badgers,Australia
+Hilton Cartwright,Tylwch Honey Badgers,Australia
+Hilton Cartwright,Tylwch Honey Badgers,Australia
+Ben Green,Port Talbot Pirates,England
+Ben Green,Port Talbot Pirates,England
+Ben Green,Port Talbot Pirates,England
+Ben Green,Port Talbot Pirates,England
+Chris Green,Swansea Snakes,Australia
+Chris Green,Swansea Snakes,Australia
+Chris Green,Swansea Snakes,Australia
+Chris Green,Swansea Snakes,Australia
+Rahmanullah Gurbaz,Bala Barbarians,Afghanistan,True
+Rahmanullah Gurbaz,Bala Barbarians,Afghanistan,True
+Rahmanullah Gurbaz,Bala Barbarians,Afghanistan,True
+Rahmanullah Gurbaz,Bala Barbarians,Afghanistan,True
+Tom Haines,Colwyn Bay Centurions,England
+Tom Haines,Colwyn Bay Centurions,England
+Tom Haines,Colwyn Bay Centurions,England
+Tom Haines,Colwyn Bay Centurions,England
+Tawanda Muyeye,Caernarfon Casuals,England
+Tawanda Muyeye,Caernarfon Casuals,England
+Tawanda Muyeye,Caernarfon Casuals,England
+Tawanda Muyeye,Caernarfon Casuals,England
+Olly Stone,Hay on Wye Lowreys,England
+Olly Stone,Hay on Wye Lowreys,England
+Olly Stone,Hay on Wye Lowreys,England
+Olly Stone,Hay on Wye Lowreys,England
+Andrew Tye,Cardiff Crocodiles,Australia
+Andrew Tye,Cardiff Crocodiles,Australia
+Andrew Tye,Cardiff Crocodiles,Australia
+Andrew Tye,Cardiff Crocodiles,Australia
+Sam Curran,Hay on Wye Lowreys,England
+Sam Curran,Hay on Wye Lowreys,England
+Sam Curran,Hay on Wye Lowreys,England
+Sam Curran,Hay on Wye Lowreys,England
+Wayne Madsen,Holyhead Wigwams,Italy
+Wayne Madsen,Holyhead Wigwams,Italy
+Wayne Madsen,Holyhead Wigwams,Italy
+Wayne Madsen,Holyhead Wigwams,Italy
+Paul Stirling,Tenby Rums,Ireland
+Paul Stirling,Tenby Rums,Ireland
+Paul Stirling,Tenby Rums,Ireland
+Paul Stirling,Tenby Rums,Ireland
+Amid O'Sanjh,Colwyn Bay Centurions,Wales
+Amid O'Sanjh,Colwyn Bay Centurions,Wales
+Rahkeem Cornwall,Tylwch Honey Badgers,West Indies
+Rahkeem Cornwall,Tylwch Honey Badgers,West Indies
+Rahkeem Cornwall,Tylwch Honey Badgers,West Indies
+Rahkeem Cornwall,Tylwch Honey Badgers,West Indies
+Liam Patterson-White,Tylwch Honey Badgers,England
+Liam Patterson-White,Tylwch Honey Badgers,England
+Liam Patterson-White,Tylwch Honey Badgers,England
+Liam Patterson-White,Tylwch Honey Badgers,England
+Joe Denly,Port Talbot Pirates,England
+Joe Denly,Port Talbot Pirates,England
+Joe Denly,Port Talbot Pirates,England
+Joe Denly,Port Talbot Pirates,England
+Michael Taylor,Tenby Rums,Wales
+Michael Taylor,Tenby Rums,Wales
+Jackie Kaleese,Bala Barbarians,France
+Jackie Kaleese,Bala Barbarians,France
+Sammy Lovelock,Bala Barbarians,West Indies
+Sammy Lovelock,Bala Barbarians,West Indies
+Lewis McManus,Nantgaredig Nighthawks,England,True
+Lewis McManus,Nantgaredig Nighthawks,England,True
+Lewis McManus,Nantgaredig Nighthawks,England,True
+Lewis McManus,Nantgaredig Nighthawks,England,True
+Jake Davies,Bala Barbarians,Wales
+Jake Davies,Bala Barbarians,Wales
+Matt Parkinson,Holyhead Wigwams,England
+Matt Parkinson,Holyhead Wigwams,England
+Matt Parkinson,Holyhead Wigwams,England
+Matt Parkinson,Holyhead Wigwams,England
+Nick Daley,Caernarfon Casuals,Wales
+Nick Daley,Caernarfon Casuals,Wales
+Owain Baddock,Caernarfon Casuals,Wales
+Owain Baddock,Caernarfon Casuals,Wales
+Colin Carrot,Aberystwyth Arrows,England,True
+Colin Carrot,Aberystwyth Arrows,England,True
+Tom Hartley,Colwyn Bay Centurions,England
+Tom Hartley,Colwyn Bay Centurions,England
+Tom Hartley,Colwyn Bay Centurions,England
+Tom Hartley,Colwyn Bay Centurions,England
+Ben Kellaway,Nantgaredig Nighthawks,Wales
+Ben Kellaway,Nantgaredig Nighthawks,Wales
+Ben Kellaway,Nantgaredig Nighthawks,Wales
+Ben Kellaway,Nantgaredig Nighthawks,Wales
+Ollie Robinson,Cardiff Crocodiles,England
+Ollie Robinson,Cardiff Crocodiles,England
+Ollie Robinson,Cardiff Crocodiles,England
+Ollie Robinson,Cardiff Crocodiles,England
+Richie Berrington,Holyhead Wigwams,Scotland
+Richie Berrington,Holyhead Wigwams,Scotland
+Richie Berrington,Holyhead Wigwams,Scotland
+Richie Berrington,Holyhead Wigwams,Scotland
+Derwen Bennion,Holyhead Wigwams,Wales
+Derwen Bennion,Holyhead Wigwams,Wales
+Cyril Bogbrush,Swansea Snakes,England
+Cyril Bogbrush,Swansea Snakes,England
+Dan Douthwaite,Tylwch Honey Badgers,England
+Dan Douthwaite,Tylwch Honey Badgers,England
+Dan Douthwaite,Tylwch Honey Badgers,England
+Dan Douthwaite,Tylwch Honey Badgers,England
+Garath Griffiths,Colwyn Bay Centurions,Wales
+Garath Griffiths,Colwyn Bay Centurions,Wales
+John Turner,Tenby Rums,England
+John Turner,Tenby Rums,England
+John Turner,Tenby Rums,England
+John Turner,Tenby Rums,England
+Tom Kohler-Cadmore,Bala Barbarians,England,True
+Tom Kohler-Cadmore,Bala Barbarians,England,True
+Tom Kohler-Cadmore,Bala Barbarians,England,True
+Tom Kohler-Cadmore,Bala Barbarians,England,True
+Roman Walker,Aberystwyth Arrows,Wales
+Roman Walker,Aberystwyth Arrows,Wales
+Roman Walker,Aberystwyth Arrows,Wales
+Roman Walker,Aberystwyth Arrows,Wales
+Crofton Bell-Dividend,Caernarfon Casuals,England
+Crofton Bell-Dividend,Caernarfon Casuals,England
+Jafer Chohan,Cardiff Crocodiles,England
+Jafer Chohan,Cardiff Crocodiles,England
+Jafer Chohan,Cardiff Crocodiles,England
+Jafer Chohan,Cardiff Crocodiles,England
+Terry Ray,Tenby Rums,Sri Lanka
+Terry Ray,Tenby Rums,Sri Lanka
+Daniel Sherwood,Colwyn Bay Centurions,Wales
+Daniel Sherwood,Colwyn Bay Centurions,Wales
+Werner Von Prawn,Nantgaredig Nighthawks,Germany
+Werner Von Prawn,Nantgaredig Nighthawks,Germany
+Danny Briggs,Holyhead Wigwams,England
+Danny Briggs,Holyhead Wigwams,England
+Danny Briggs,Holyhead Wigwams,England
+Danny Briggs,Holyhead Wigwams,England
+Dylan Taylor,Tenby Rums,Wales
+Dylan Taylor,Tenby Rums,Wales
+Tymal Mills,Nantgaredig Nighthawks,England
+Tymal Mills,Nantgaredig Nighthawks,England
+Tymal Mills,Nantgaredig Nighthawks,England
+Tymal Mills,Nantgaredig Nighthawks,England
+Alf Brathenwaite-Gravy,Holyhead Wigwams,Wales
+Alf Brathenwaite-Gravy,Holyhead Wigwams,Wales
+Daniel Sams,Hay on Wye Lowreys,Australia
+Daniel Sams,Hay on Wye Lowreys,Australia
+Daniel Sams,Hay on Wye Lowreys,Australia
+Daniel Sams,Hay on Wye Lowreys,Australia
+Michael Van Derwen,Tenby Rums,Netherlands
+Michael Van Derwen,Tenby Rums,Netherlands
+Sunil Narine,Port Talbot Pirates,West Indies
+Sunil Narine,Port Talbot Pirates,West Indies
+Sunil Narine,Port Talbot Pirates,West Indies
+Sunil Narine,Port Talbot Pirates,West Indies
+Craig Overton,Port Talbot Pirates,England
+Craig Overton,Port Talbot Pirates,England
+Craig Overton,Port Talbot Pirates,England
+Craig Overton,Port Talbot Pirates,England
+Chad Armstrong,Swansea Snakes,Sri Lanka
+Chad Armstrong,Swansea Snakes,Sri Lanka
+James Hill,Tylwch Honey Badgers,Ireland
+James Hill,Tylwch Honey Badgers,Ireland
+Richard Whitmarsh,Port Talbot Pirates,Wales,True
+Richard Whitmarsh,Port Talbot Pirates,Wales,True
+David Lloyd,Port Talbot Pirates,Wales
+David Lloyd,Port Talbot Pirates,Wales
+David Lloyd,Port Talbot Pirates,Wales
+David Lloyd,Port Talbot Pirates,Wales
+Aneurin Donald,Hay on Wye Lowreys,Wales
+Aneurin Donald,Hay on Wye Lowreys,Wales
+Aneurin Donald,Hay on Wye Lowreys,Wales
+Aneurin Donald,Hay on Wye Lowreys,Wales
+Andy Gorvin,Nantgaredig Nighthawks,Wales
+Andy Gorvin,Nantgaredig Nighthawks,Wales
+Andy Gorvin,Nantgaredig Nighthawks,Wales
+Andy Gorvin,Nantgaredig Nighthawks,Wales
+Will Jones,Cardiff Crocodiles,Wales
+Will Jones,Cardiff Crocodiles,Wales
+Rocky Flintoff,Colwyn Bay Centurions,England
+Rocky Flintoff,Colwyn Bay Centurions,England
+Rocky Flintoff,Colwyn Bay Centurions,England
+Rocky Flintoff,Colwyn Bay Centurions,England
+Chaminda Karunanayake,Tenby Rums,England
+Chaminda Karunanayake,Tenby Rums,England
+Bobby Llewellyn,Tenby Rums,Wales
+Bobby Llewellyn,Tenby Rums,Wales
+Prem Sisodiya,Hay on Wye Lowreys,Wales
+Prem Sisodiya,Hay on Wye Lowreys,Wales
+Prem Sisodiya,Hay on Wye Lowreys,Wales
+Prem Sisodiya,Hay on Wye Lowreys,Wales
+Ifon D'lballs,Bala Barbarians,France
+Ifon D'lballs,Bala Barbarians,France
+Spud Gunnarson,Aberystwyth Arrows,Scotland
+Spud Gunnarson,Aberystwyth Arrows,Scotland
+Beresford Hepplethwaite,Holyhead Wigwams,England
+Beresford Hepplethwaite,Holyhead Wigwams,England
+Dougal Tennants,Swansea Snakes,Scotland
+Dougal Tennants,Swansea Snakes,Scotland
+Brad Wheal,Hay on Wye Lowreys,Scotland
+Brad Wheal,Hay on Wye Lowreys,Scotland
+Brad Wheal,Hay on Wye Lowreys,Scotland
+Brad Wheal,Hay on Wye Lowreys,Scotland
+Will Smale,Holyhead Wigwams,Wales,True
+Will Smale,Holyhead Wigwams,Wales,True
+Will Smale,Holyhead Wigwams,Wales,True
+Will Smale,Holyhead Wigwams,Wales,True
+Iestyn Scourfield,Tenby Rums,Wales
+Iestyn Scourfield,Tenby Rums,Wales
+Josh De Caires,Aberystwyth Arrows,England
+Josh De Caires,Aberystwyth Arrows,England
+Josh De Caires,Aberystwyth Arrows,England
+Josh De Caires,Aberystwyth Arrows,England
+Jacob Lintott,Swansea Snakes,England
+Jacob Lintott,Swansea Snakes,England
+Jacob Lintott,Swansea Snakes,England
+Jacob Lintott,Swansea Snakes,England
+George Garton,Cardiff Crocodiles,England
+George Garton,Cardiff Crocodiles,England
+George Garton,Cardiff Crocodiles,England
+George Garton,Cardiff Crocodiles,England
+Peter Ian Steaker,Aberystwyth Arrows,Ireland
+Peter Ian Steaker,Aberystwyth Arrows,Ireland
+Robert 'Bobby' Bland,Caernarfon Casuals,England
+Robert 'Bobby' Bland,Caernarfon Casuals,England
+Kareem Egoodness,Tenby Rums,Spain,True
+Kareem Egoodness,Tenby Rums,Spain,True
+Asa Tribe,Colwyn Bay Centurions,England
+Asa Tribe,Colwyn Bay Centurions,England
+Asa Tribe,Colwyn Bay Centurions,England
+Asa Tribe,Colwyn Bay Centurions,England
+John Bennon,Cardiff Crocodiles,Wales,True
+John Bennon,Cardiff Crocodiles,Wales,True
+Hari Ruthere,Caernarfon Casuals,Bangladesh
+Hari Ruthere,Caernarfon Casuals,Bangladesh
+Baglan Bowen,Port Talbot Pirates,Wales
+Baglan Bowen,Port Talbot Pirates,Wales
+Chocky Spaniel,Hay on Wye Lowreys,Wales
+Chocky Spaniel,Hay on Wye Lowreys,Wales
